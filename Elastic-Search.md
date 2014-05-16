@@ -6,3 +6,6 @@ Term count:
 
 Adding autocomplete (unchecked):
 [http://jontai.me/blog/2013/02/adding-autocomplete-to-an-elasticsearch-search-application/](http://jontai.me/blog/2013/02/adding-autocomplete-to-an-elasticsearch-search-application/)
+
+Dropwizard integration with ElasticSearch (worth trying):
+[http://www.gridshore.nl/2014/05/15/using-dropwizard-combination-elasticsearch/](http://www.gridshore.nl/2014/05/15/using-dropwizard-combination-elasticsearch/)
