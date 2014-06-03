@@ -9,3 +9,6 @@ Adding autocomplete (unchecked):
 
 Dropwizard integration with ElasticSearch (worth trying):
 [http://www.gridshore.nl/2014/05/15/using-dropwizard-combination-elasticsearch/](http://www.gridshore.nl/2014/05/15/using-dropwizard-combination-elasticsearch/)
+
+worth checking:
+[https://github.com/joschi/dropwizard-elasticsearch](https://github.com/joschi/dropwizard-elasticsearch)
